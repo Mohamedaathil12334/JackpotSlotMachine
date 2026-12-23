@@ -1,0 +1,6 @@
+# Preserve Unity's generated WebGL files exactly on every checkout.
+Build/WebGL/** -text
+*.wasm binary
+*.data binary
+*.wav binary
+*.png binary
